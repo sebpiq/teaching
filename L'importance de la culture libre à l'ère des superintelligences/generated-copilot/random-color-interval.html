@@ -1,0 +1,30 @@
+<!-- Page web that displays a random color in full screen and changes every second -->
+<html>
+<head>
+    <title>Random Color</title>
+    <meta charset="utf-8">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+<script>
+    function randomColor() {
+        var color = '#';
+        for (var i = 0; i < 6; i++) {
+            color += Math.floor(Math.random() * 16).toString(16);
+        }
+        return color;
+    }
+
+    function changeColor() {
+        document.body.style.backgroundColor = randomColor();
+    }
+
+    setInterval(changeColor, 10);
+</script>
+</body>
+</html>

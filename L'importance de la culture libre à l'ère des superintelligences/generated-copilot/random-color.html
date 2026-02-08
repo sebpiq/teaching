@@ -1,0 +1,75 @@
+<!-- Web page showing many elements with random colors changing and moving in all directions -->
+<DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Random color</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        div {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            animation: move 10s infinite;
+        }
+        @keyframes move {
+            0% {
+                top: 0;
+                left: 0;
+            }
+            25% {
+                top: 0;
+                left: calc(100vw - 100px);
+            }
+            50% {
+                top: calc(100vh - 100px);
+                left: calc(100vw - 100px);
+            }
+            75% {
+                top: calc(100vh - 100px);
+                left: 0;
+            }
+            100% {
+                top: 0;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <script>
+        function randomColor() {
+            return '#' + Math.floor(Math.random() * 16777215).toString(16);
+        }
+        function randomPosition() {
+            return Math.floor(Math.random() * 100) + 'vh';
+        }
+        function randomSize() {
+            return Math.floor(Math.random() * 100) + 'px';
+        }
+        function randomShape() {
+            return Math.floor(Math.random() * 100) + '%';
+        }
+        function randomAnimation() {
+            return Math.floor(Math.random() * 10) + 's';
+        }
+        function randomElement() {
+            var element = document.createElement('div');
+            element.style.backgroundColor = randomColor();
+            element.style.top = randomPosition();
+            element.style.left = randomPosition();
+            element.style.width = randomSize();
+            element.style.height = randomSize();
+            element.style.borderRadius = randomShape();
+            element.style.animationDuration = randomAnimation();
+            document.body.appendChild(element);
+        }
+        setInterval(randomElement, 100);
+    </script>
+</body>
+</html>

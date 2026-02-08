@@ -1,0 +1,40 @@
+<!-- Web page synthesizing a random sound using Web Audio API -->
+<DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Random sound</title>
+    </head>
+    <body>
+        <button onclick="randomAudio()">Play random sound</button>
+        <script>
+            function randomFrequency() {
+                return Math.floor(Math.random() * 1000);
+            }
+            function randomDuration() {
+                return Math.floor(Math.random() * 1000);
+            }
+            function randomVolume() {
+                return Math.floor(Math.random() * 1000);
+            }
+            function randomWave() {
+                return Math.floor(Math.random() * 1000);
+            }
+            var audioContext = new AudioContext();
+            function randomAudio() {
+                var oscillator = audioContext.createOscillator();
+                oscillator.frequency.value = randomFrequency();
+                oscillator.type = randomWave();
+                var gainNode = audioContext.createGain();
+                gainNode.gain.value = randomVolume();
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                oscillator.start();
+                setTimeout(function() {
+                    oscillator.stop();
+                }, randomDuration());
+            }
+            setInterval(randomAudio, 100);
+        </script>
+    </body>
+</html>
