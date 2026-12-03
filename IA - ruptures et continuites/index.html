@@ -5,67 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IA : Perspectives</title>
     <link rel="stylesheet" href="./styles/style.css">
-    <style>
-        .pdf-container {
-            position: relative;
-            width: 100%;
-            height: 85vh;
-        }
-        .pdf-container embed {
-            width: 100%;
-            height: 100%;
-        }
-        .fullscreen-btn {
-            position: absolute;
-            bottom: 10px;
-            right: 10px;
-            background: rgba(0, 0, 0, 0.7);
-            color: white;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            padding: 8px 16px;
-            cursor: pointer;
-            font-family: 'Silkscreen';
-            font-size: 1rem;
-            z-index: 10;
-            transition: background 0.3s;
-        }
-        .fullscreen-btn:hover {
-            background: rgba(255, 255, 255, 0.1);
-        }
-        .pdf-container:fullscreen {
-            background: black;
-            padding: 20px;
-        }
-        .pdf-container:-webkit-full-screen {
-            background: black;
-            padding: 20px;
-        }
-        .pdf-container:-moz-full-screen {
-            background: black;
-            padding: 20px;
-        }
-        .pdf-container:fullscreen embed,
-        .pdf-container:-webkit-full-screen embed,
-        .pdf-container:-moz-full-screen embed {
-            width: 100%;
-            height: 100%;
-        }
-        .tag-cloud {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 1.5rem 2rem;
-            max-width: 90%;
-            margin: 0 auto;
-            line-height: 1.8;
-        }
-        .tag-cloud span {
-            font-family: 'Silkscreen';
-            font-size: 1.4rem;
-            color: #fff;
-        }
-    </style>
 </head>
 <body>
 
@@ -233,89 +172,130 @@
 
     <!---------------------------------------------------------------------->
 
-    <section class="slide">
-        <h2>Reconnaître un carré</h2>
+    <section class="slide" id="addition-slide">
+        <h2>On partage l'addition ?</h2>
         <!--
-        Exercice : Comment peut-on reconnaître un carré ?
-        Demander au public de proposer des règles pour identifier un carré.
+        Exercice : Ecrire une procédure pour calculer le partage de l'addition au restaurant.
         -->
-        <img src="./apprentissage_machine/square.png" alt="Square" class="slide-image">
+        <div>
+            <img src="./apprentissage_machine/plate.png" alt="Assiette et couverts" class="slide-image">
+            <table>
+                <thead>
+                    <tr><th>Qui</th><th>Commande</th><th>Prix</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Aminata</td><td>Burger frites</td><td>14,50&nbsp;€</td></tr>
+                    <tr><td>Camille</td><td>Risotto</td><td>15,00&nbsp;€</td></tr>
+                    <tr><td>Léa</td><td>Salade César</td><td>12,00&nbsp;€</td></tr>
+                    <tr><td>Aminata + Léa</td><td>Planche à partager</td><td>9,00&nbsp;€</td></tr>
+                    <tr><td>Tout le monde</td><td>Carafe de vin</td><td>18,00&nbsp;€</td></tr>
+                    <tr><td>Camille</td><td>Café</td><td>2,50&nbsp;€</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><td colspan="2">Total</td><td>71,00&nbsp;€</td></tr>
+                </tfoot>
+            </table>
+        </div>
+    </section>
+
+    <section class="slide" id="addition-procedure-slide">
+        <h2>Instructions pour calculer <br>le partage de l'addition</h2>
+        <table>
+            <tr><th><strong>Au début</strong></th><td>→</td><td>Donner à chaque personne un total de 0 €</td></tr>
+            <tr><th><strong>Pour chaque</strong> ligne de l'addition</th><td>→</td><td>Regarder qui a commandé</td></tr>
+            <tr class="nested"><th><strong>Si</strong> une seule personne</th><td>→</td><td>Ajouter le prix à son total</td></tr>
+            <tr class="nested"><th><strong>Si</strong> plusieurs personnes</th><td>→</td><td>Diviser le prix par leur nombre, et ajouter cette part au total de chacune</td></tr>
+            <tr><th><strong>Quand</strong> toutes les lignes sont traitées</th><td>→</td><td>Chaque personne paie son total ✓</td></tr>
+        </table>
     </section>
 
     <section class="slide">
-        <h2>Instructions pour <br>reconnaître un carré</h2>
-        <ol>
-            <li>Compter le nombre de côtés → doit être égal à 4</li>
-            <li>Mesurer la longueur de chaque côté → tous les côtés doivent être égaux</li>
-            <li>Mesurer chaque angle → tous les angles doivent être de 90°</li>
-            <li>Si toutes les conditions sont remplies → c'est un carré ✓</li>
-        </ol>
-    </section>
-
-    <section class="slide">
-        <h2>Reconnaître une chaise</h2>
+        <h2>Reconnaître Cher</h2>
         <!--
-        Exercice : Comment peut-on reconnaître une chaise ?
-        Demander au public de proposer des règles pour identifier une chaise.
+        Exercice : Parmi tous ces visages, lesquels sont ceux de Cher ?
+        Réponse : 2, 4 et 7.
+        Tout le monde la reconnaît instantanément. Mais comment est-ce qu'on fait ?
         -->
-        <img src="./apprentissage_machine/chair.jpg" alt="Chair" class="slide-image">
+        <div class="photo-grid">
+            <!--
+            Photos : Wikimedia Commons
+            1. Barbara, Amsterdam, 1965 — Ron Kroon (ANEFO) — CC0 1.0
+            2. Cher, Pays-Bas, 1966 — Joop van Bilsen / Anefo — CC0 1.0
+            3. Dionne Warwick, Amsterdam, 1966 — Anefo / Nationaal Archief — CC0 1.0
+            4. Cher, portrait par Harry Langdon, 1978 — Harry Langdon — CC0 1.0
+            5. Marianne Faithfull, 1966 — A. Vente — CC BY-SA 3.0 NL
+            6. Tammy Wynette, 1977 — Gene Pugh — CC BY-SA 2.0
+            7. Cher, tournée 2019 — Raph_PH — CC BY-SA 4.0
+            8. Judith Durham, 1970 — Allan Warren — CC BY-SA 3.0
+            -->
+            <figure><img src="./apprentissage_machine/cher/jeu1_1.jpg" alt="Barbara"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_2.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_3.jpg" alt="Dionne Warwick"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_4.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_5.jpg" alt="Marianne Faithfull"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_6.jpg" alt="Tammy Wynette"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_7.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu1_8.jpg" alt="Judith Durham"></figure>
+        </div>
 
         <!--
-        [5mn] Diviser le public en groupes de 4-5, leur donner 5 minutes pour produire une description exhaustive des règles qui permettent de décrire une chaise. 
+        [5mn] Diviser le public en groupes de 4-5, leur donner 5 minutes pour écrire des instructions qui permettraient à quelqu'un qui ne l'a jamais vue de reconnaître le visage de Cher parmi les autres.
 
-        Exemple : 
-        C'est un objet en bois
-        Il a 4 pieds
-        Il a un dossier
+        Exemple :
+        Elle a de longs cheveux noirs et raides
+        Elle a des pommettes hautes
+        Elle a les yeux foncés
         Etc.
 
-        [2mn] Demander à un groupe ou deux de partager leur description d'une chaise.
+        [2mn] Demander à un groupe ou deux de lire leurs instructions.
 
-        [3mn] Demander au public de trouver un contre-exemple.
+        [3mn] Vérifier avec les photos : est-ce que les instructions éliminent bien tous les autres visages ?
         -->
     </section>
     
     <section class="slide">
-        <div class="tag-cloud">
-            <span>Chaise de bureau</span>
-            <span>Chaise de gaming</span>
-            <span>Chaise monobloc</span>
-            <span>Chaise longue</span>
-            <span>Chaise de jardin</span>
-            <span>Chaise pliante</span>
-            <span>Chaise à bascule</span>
-            <span>Chaise-sac à dos</span>
-            <span>Chaise gonflable</span>
-            <span>Chaise de massage</span>
-            <span>Chaise roulante</span>
-            <span>Chaise à porteurs</span>
-            <span>Chaise électrique</span>
-            <span>Chaise en glace</span>
-            <span>Chaise suspendue</span>
-            <span>Tabouret</span>
-            <span>Pouf et bean bags</span>
-            <span>Fauteuil de dentiste / coiffeur</span>
-            <span>Siège éjectable</span>
-            <span>Trône</span>
-            <span>Siège bébé</span>
+        <div class="photo-grid">
+            <!--
+            Photos : Wikimedia Commons
+            1. Cher en concert, 1981 — Rtracker — CC BY-SA 3.0
+            2. Tina Turner, Grammy Awards, 1985 — Iris Schneider / Los Angeles Times, UCLA Library — CC BY 4.0
+            3. Cher, soirée WKTU, 1996 — M Abancourt — CC BY 2.0
+            4. Grace Jones, Los Angeles, 1984 — Gary Friedman / Los Angeles Times, UCLA Library — CC BY 4.0
+            5. Cyndi Lauper, 1985 — Glenn Francis (Toglenn) — CC BY-SA 3.0
+            6. Cher, Phoenix, 2020 — Gage Skidmore — CC BY-SA 3.0
+            7. Patti Smith, 1978 — UCLA Library Special Collections — CC BY 2.0
+            8. Cher en concert, tournée Heart of Stone, 1990 — Amy Strycula — CC BY-SA 3.0
+            -->
+            <figure><img src="./apprentissage_machine/cher/jeu2_1.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_2.jpg" alt="Tina Turner"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_3.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_4.jpg" alt="Grace Jones"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_5.jpg" alt="Cyndi Lauper"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_6.jpg" alt="Cher"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_7.jpg" alt="Patti Smith"></figure>
+            <figure><img src="./apprentissage_machine/cher/jeu2_8.jpg" alt="Cher"></figure>
         </div>
 
         <!--
-        Difficile d'écrire un programme lorsqu'on n'est pas capable de décrire précisemment le problème.
+        Et celles-ci ? Est-ce que vos instructions retrouvent encore Cher parmi ces nouveaux visages ?
+        Réponse : 1, 3, 6 et 8. Les autres sont Tina Turner, Grace Jones, Cyndi Lauper et Patti Smith.
+        Confronter les instructions des groupes à chaque photo : repérer les Cher qui leur échappent, et les autres chanteuses qu'elles prennent pour Cher.
 
-        L'approche est qu'on va écrire un programme qui va être capable de construire un modèle statistique de ce qui est une chaise et ce qui n'en est pas.
+        Difficile d'écrire un programme lorsqu'on n'est pas capable de décrire précisément le problème.
+
+        L'approche est qu'on va écrire un programme qui va être capable de construire un modèle statistique de ce qui est le visage de Cher et ce qui n'en est pas.
 
         Ceci est l'approche qui est à la base de l'intelligence artificielle moderne.
         -->
     </section>
 
-    <section class="slide">
+    <section class="slide" id="polanyi-slide">
         <h2>Exemple du <br>paradoxe de Polanyi</h2>
-        <table class="comparison-table">
+        <table>
             <thead>
                 <tr>
-                    <th>Reconnaitre un Carré</th>
-                    <th>Reconnaitre une Chaise</th>
+                    <th>Partager l'addition</th>
+                    <th>Reconnaître Cher</th>
                 </tr>
             </thead>
             <tbody>
@@ -323,7 +303,7 @@
                     <td>
                         <ul>
                             <li>Procédure facile à décrire</li>
-                            <li>Pour un.e humain.e : procédure difficile à mettre en œuvre (sortir sa règle, son équerre, etc.)</li>
+                            <li>Pour un.e humain.e : procédure fastidieuse à mettre en œuvre (sortir sa calculette, risque d'erreur, etc.)</li>
                         </ul>
                         <br>
                         <b>→ Paradigme de programmation traditionnel (simple algorithme de décision)</b>
@@ -331,7 +311,7 @@
                     <td>
                         <ul>
                             <li>Procédure très difficile à décrire</li>
-                            <li>Pour un.e humain.e : Procédure facile à mettre en œuvre (reconnaissance visuelle instantanée)</li>
+                            <li>Pour un.e humain.e : procédure facile à mettre en œuvre (reconnaissance d'un visage instantanée)</li>
                         </ul>
                         <br>
                         <b>→ Nécessite un nouveau paradigme de programmation (apprentissage automatique)</b>
@@ -352,15 +332,15 @@
     <section class="slide">
         <h2>Apprentissage automatique</h2>
         <!--
-        Au lieu de décrire la procédure pour reconnaître une chaise, on va entraîner un modèle statistique à partir d'exemples.
-        
-        Le programme va analyser de nombreux exemples de chaises et de non-chaises pour apprendre à distinguer les caractéristiques qui définissent une chaise, sans qu'on ait besoin de les décrire explicitement.
-        
+        Au lieu de décrire la procédure pour reconnaître le visage de Cher, on va entraîner un modèle statistique à partir d'exemples.
+
+        Le programme va analyser de nombreuses photos de Cher et d'autres visages pour apprendre à distinguer les caractéristiques qui définissent le visage de Cher, sans qu'on ait besoin de les décrire explicitement.
+
         C'est le principe de l'apprentissage automatique (machine learning) qui est à la base de l'intelligence artificielle moderne.
 
         Est-ce qu'avec le machine learning on dépasse le paradoxe de Polanyi ?
         -->
-        <img src="./apprentissage_machine/chair_array.jpg" alt="Array of chairs" class="slide-image">
+        <img src="./apprentissage_machine/faces_grid.png" alt="Grille de visages" class="slide-image">
     </section>
 
     <section class="slide" id="ia-images-slide">
@@ -728,12 +708,12 @@
 
     <section class="slide tall-slide">
         <h2>Bibliographie</h2>
-        <ul style="text-align: left; max-width: 90%; font-size: 1.8rem; line-height: 1.6;">
-            <li style="margin-bottom: 1.5rem;"><strong>Aux sources de l'utopie numérique</strong><br>De la contre-culture à la cyberculture, Stewart Brand, un homme d'influence<br><em>Fred Turner | 2006</em></li>
-            <li style="margin-bottom: 1.5rem;"><strong>Le Transhumanisme</strong><br><em>Nicolas le Dévédec | 2024</em></li>
-            <li style="margin-bottom: 1.5rem;"><strong>Fragment sur les machines (Grundrisse)</strong><br><em>Karl Marx | 1857</em></li>
-            <li style="margin-bottom: 1.5rem;"><strong>Le Réalisme capitaliste. N'y a-t-il pas d'alternative ?</strong><br><em>Mark Fisher | 2009</em></li>
-            <li style="margin-bottom: 1.5rem;"><strong>La Terraformation</strong><br><em>Benjamin H. Bratton | 2019</em></li>
+        <ul>
+            <li><strong>Aux sources de l'utopie numérique</strong><br>De la contre-culture à la cyberculture, Stewart Brand, un homme d'influence<br><em>Fred Turner | 2006</em></li>
+            <li><strong>Le Transhumanisme</strong><br><em>Nicolas le Dévédec | 2024</em></li>
+            <li><strong>Fragment sur les machines (Grundrisse)</strong><br><em>Karl Marx | 1857</em></li>
+            <li><strong>Le Réalisme capitaliste. N'y a-t-il pas d'alternative ?</strong><br><em>Mark Fisher | 2009</em></li>
+            <li><strong>La Terraformation</strong><br><em>Benjamin H. Bratton | 2019</em></li>
         </ul>
     </section>
 
@@ -760,6 +740,29 @@
         
         function showIAImages() {
             window.open('https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=intelligence+artificielle&ia=images&iax=images', '_blank', 'width=1200,height=800');
+        }
+
+        if (new URLSearchParams(location.search).has('notes')) {
+            showNotes();
+        }
+
+        function showNotes() {
+            document.body.classList.add('notes-mode');
+            for (const slide of document.querySelectorAll('.slide:not(.excluded-slide)')) {
+                const notes = [...slide.childNodes]
+                    .filter(node => node.nodeType === Node.COMMENT_NODE)
+                    .map(node => node.textContent.split('\n').map(line => line.trim()).join('\n').trim())
+                    .join('\n\n');
+
+                const row = document.createElement('div');
+                row.className = 'slide-row';
+                slide.replaceWith(row);
+
+                const aside = document.createElement('aside');
+                aside.className = 'slide-notes';
+                aside.textContent = notes;
+                row.append(slide, aside);
+            }
         }
     </script>
 </body>
