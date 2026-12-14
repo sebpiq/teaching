@@ -11,166 +11,31 @@
     <section class="slide">
         <h1>Introduction</h1>
         <!--
-        Introduction performance -> Automatisation de mon job, mais en fait c'est quoi l'automatisation ?
+        Présentation
+        -->
+    </section>
+
+    <section class="slide" id="plan-slide">
+        <ol>
+            <li>Qu'est-ce que l'IA ?</li>
+            <li>Impératifs économiques</li>
+            <li>Imaginaires socio-techniques</li>
+            <li>Présent</li>
+            <li>Futur</li>
+        </ol>
+        <!--
+        Objectif de ce cours : 
+        dessiner des trajectoires entre le passé : les processus socio-culturels qui ont donné naissance à l'IA telle que nous la connaissons, et des futurs possibles.
         -->
     </section>
 
     <!---------------------------------------------------------------------->
 
-    <section class="slide">
-        <h1>Automatisation</h1>
-    </section>
-    
-    <section class="slide">
-        <h2>Le cycle du capital</h2>
-        <!--
-        Le capitalisme est un système dynamique dont la loi constitutive est l'accumulation de capital.
-
-        Quantité d'argent A ---[production]--–> marchandise ---[vente]--–> Quantité d'argent A'
-
-        Plus-value = A' - A
-
-        Ce processus est cyclique : 
-
-        A' ---[production]--–> marchandise ---[vente]--–> A''
-        A'' ---[production]--–> marchandise ---[vente]--–> A'''
-        etc.
-
-        Ici, on représente un cycle statique idéaltypique, ou à chaque recommencement du cycle, la quantité de capital investie est la même (A). La plus-value extraite à chaque cycle est consommée plutôt que réinvestie.
-        -->
-        <img src="./automatisation/cycle.svg" alt="Cycle d'automatisation" class="slide-image">
-    </section>
+    <div class="part">
 
     <section class="slide">
-        <h2>L'accumulation</h2>
-        <!--
-        Mais en réalité, il est plus rationnel à chaque cycle de réinvestir une partie de a plus-value engrangée afin d'optimiser le cycle suivant.
-
-        Lorsque je pars de A, puis que j'arrive à gagner A' ; au lieu de mettre dans ma poche tout la différence A' - A, je peux faire un pari sur le futur, et décider de la réinvestir pour gagner encore plus au prochain cycle, par exemple je peux investir pour augmenter le volume de marchandises produites, mais je peux aussi investir pour réduire mes coûts de production.
-        -->
-        <img src="./automatisation/accumulation.svg" alt="Accumulation" class="slide-image">
+        <h1><span class="part-number">01</span>Qu'est-ce que l'IA ?</h1>
     </section>
-    
-    <section class="slide excluded-slide">
-        <h2>L'automatisation</h2>
-        <!-- Lorsque cet investissement prend la forme de machines ou de systèmes techniques destinés à substituer ou augmenter du travail vivant, on parle d'automatisation.
-        
-        Celle-ci réduit la dépendance aux coûts salariaux et renforce la productivité du travail. Elle permet ainsi à chaque cycle d'augmenter la plus-value par rapport au cycle précédent. -->
-        <img src="./automatisation/automatisation.svg" alt="Automatisation" class="slide-image">
-    </section>
-
-    <section class="slide">
-        <h2>Compétitivité, innovation et viralité</h2>
-
-        <blockquote>
-            <p>C'est sa propre vitesse qui fait progresser la technique et ceci pour deux raisons : la première est qu'il faut entretenir les industries traditionnelles. La seconde n'est autre que la loi fondamentale de la société technicienne : "ce qui peut être fait techniquement le sera nécessairement". C'est ainsi que le progrès applique de nouvelles techniques et crée de nouvelles industries sans chercher à savoir si elles sont ou non souhaitables.</p>
-            <strong>Dennis Gabor, 1971</strong>
-        </blockquote>
-
-        <!--
-        Cette dynamique de compétitivité a un caractère systémique. Lorsqu'un acteur innove, les autres acteurs qui se battent pour le même marché doivent suivre, au risque de perdre du terrain et éventuellement de disparaitre.
-
-        Ainsi dès qu'une firme adopte une technologie permettant de réduire les coûts de production (par exemple en automatisant), la pression concurrentielle pousse les autres acteurs du secteur à imiter cette firme pour préserver leur compétitivité relative.
-
-        En conséquence, si une innovation technique apparait possible, peu importe ses effets ou sa désirabilité à long terme, il suffit qu'un acteur la déploie avec succès pour entrainer tout le monde.
-        -->
-    </section>
-    
-    <section class="slide tall-slide">
-        <h2>Vagues d'automatisation</h2>
-        <!--
-        À travers les vagues successives d'innovations technologiques, l'histoire des révolutions industrielles montre des épisodes répétés d'automatisation de secteurs entiers : la mécanisation de l'agriculture et du textile au XIXᵉ siècle, la robotisation de l'industrie manufacturière au XXᵉ siècle, ou encore l'informatisation des services financiers, bancaires et assurantiels à partir des années 1970-1980.
-        Pratiquement à chaque fois, ces épisodes d'automatisations sont accompagnés d'une forme de panique sociale, un phénomène surnommé "automation anxiety".
-
-        Prédictions de destruction massive d'emplois à chaque révolution industrielle, accompagnées aussi de prédictions d'un nouvel age d'abondance voir prédictions de Keynes (voir Autor 2014)
-
-        -->
-        <span class="year-label">1920</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_1.webp" alt="Automation Anxiety 1">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_2.webp" alt="Automation Anxiety 2">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_3.webp" alt="Automation Anxiety 3">
-        </div>
-        
-        <span class="year-label">1930</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_4.webp" alt="Automation Anxiety 4">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_5.webp" alt="Automation Anxiety 5">
-        </div>
-        
-        <span class="year-label">1940</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_6.webp" alt="Automation Anxiety 6">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_7.webp" alt="Automation Anxiety 7">
-        </div>
-        
-        <span class="year-label">1950</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_8.webp" alt="Automation Anxiety 8">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_9.webp" alt="Automation Anxiety 9">
-        </div>
-        
-        <span class="year-label">1960/1970</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_10.webp" alt="Automation Anxiety 10">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_11.webp" alt="Automation Anxiety 11">
-        </div>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_12.webp" alt="Automation Anxiety 12">
-        </div>
-        
-        <span class="year-label">1980/1990</span>
-        <div class="image-with-year">
-            <img src="./automatisation/automation_anxiety_13.webp" alt="Automation Anxiety 13">
-        </div>
-        
-        <p class="source">Source: <a href="https://newsletter.pessimistsarchive.org/p/robots-have-been-about-to-take-all" target="_blank">Pessimist's Archive Newsletter</a></p>
-    </section>
-    
-    <section class="slide excluded-slide">
-        <h2>Destruction créatrice</h2>
-        <!--
-        Schumpeter a très tôt théorisé la « destruction créatrice », selon laquelle l'innovation détruit des emplois et des activités existantes mais en génère simultanément de nouveaux. Cette dynamique s'est vérifiée sur le long terme au fil des révolutions industrielles (passage de sociétés agricoles à sociétés industrielles, puis de service).
-        -->
-        <img src="./automatisation/Population_active_et_emploi_par_grand_secteur_de_1806_à_1990.svg" alt="Population active par secteur 1806-1990" class="slide-image" style="filter: invert(1); max-height: 80vh; width: auto; max-width: 90%;">
-    </section>
-    
-    <section class="slide excluded-slide">
-        <h2>Polarisation de l'emploi</h2>
-        <!--
-        Depuis une trentaine d'années, des études (dont Acemoglu & Restrepo) montrent une tendance à l'accélération de l'automatisation combinée à un ralentissement de la création de nouvelles tâches, ce qui modifie l'équilibre historique entre destruction et création d'emplois.
-
-        Dans les pays développés, on observe de plus une diminution des emplois requérant des niveaux d'éducation moyens, au profit d'emplois peu qualifiés ou d'emplois très qualifiés.
-
-        Plus récemment, la croissance des emplois hautement qualifiés s'est ralentie.
-        -->
-        <img src="./automatisation/polarisation_emploi.png" alt="Polarisation de l'emploi" class="slide-image" style="filter: invert(1); height: 120%; width: auto; max-width: 100%; object-fit: contain;">
-        <p class="source">Source: "Why Are There Still So Many Jobs? The History and Future of Workplace Automation", David H. Autor, 2015</p>
-    </section>
-    
-    <section class="slide">
-        <h2>Le paradoxe de Polanyi</h2>
-
-        <blockquote>
-            <p>« We can know more than we can tell »</p>
-            <p>(« Nous en savons plus que ce que nous pouvons exprimer »)</p>
-            <p style="text-align: right;">— Michael Polanyi, 1966</p>
-        </blockquote>
-    </section>
-
-    <!---------------------------------------------------------------------->
 
     <section class="slide" id="addition-slide">
         <h2>On partage l'addition ?</h2>
@@ -290,7 +155,7 @@
     </section>
 
     <section class="slide" id="polanyi-slide">
-        <h2>Exemple du <br>paradoxe de Polanyi</h2>
+        <h2>Programme traditionnel VS Apprentissage automatique</h2>
         <table>
             <thead>
                 <tr>
@@ -343,6 +208,173 @@
         <img src="./apprentissage_machine/faces_grid.png" alt="Grille de visages" class="slide-image">
     </section>
 
+    <div class="part-title"><span>01</span>Qu'est-ce que l'IA ?</div>
+    </div>
+
+    <!---------------------------------------------------------------------->
+
+    <section class="slide">
+        <h2>Influences sur le développement des technologies</h2>
+        <div class="tag-cloud">
+            <span>Cadre réglementaire</span>
+            <span>Découvertes scientifiques</span>
+            <span class="highlighted">Impératifs économiques</span>
+            <span>Contraintes matérielles et environnementales</span>
+            <span>Rapports de force géopolitiques</span>
+            <span>Contingences historiques</span>
+            <span class="highlighted">Imaginaires socio-techniques</span>
+            <span>Luttes sociales</span>
+            <span>Usages et appropriations</span>
+            <span>Infrastructures existantes</span>
+        </div>
+        <!--
+        Le développement des technologies est orienté par de nombreux facteurs. Aujourd'hui nous allons parler principalement :
+        - impératifs économiques, notamment liés au mode de production capitaliste
+        - imaginaires socio techniques
+        -->
+    </section>
+
+    <div class="part">
+
+    <section class="slide">
+        <h1><span class="part-number">02</span>impératifs économiques</h1>
+    </section>
+    
+    <section class="slide tall-slide">
+        <h2>Vagues d'automatisation</h2>
+        <!--
+        À travers les vagues successives d'innovations technologiques, l'histoire des révolutions industrielles montre des épisodes répétés d'automatisation de secteurs entiers : la mécanisation de l'agriculture et du textile au XIXᵉ siècle, la robotisation de l'industrie manufacturière au XXᵉ siècle, ou encore l'informatisation des services financiers, bancaires et assurantiels à partir des années 1970-1980.
+        Pratiquement à chaque fois, ces épisodes d'automatisations sont accompagnés d'une forme de panique sociale, un phénomène surnommé "automation anxiety".
+
+        Prédictions de destruction massive d'emplois à chaque révolution industrielle, accompagnées aussi de prédictions d'un nouvel age d'abondance voir prédictions de Keynes (voir Autor 2014)
+
+        -->
+        <span class="year-label">1920</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_1.webp" alt="Automation Anxiety 1">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_2.webp" alt="Automation Anxiety 2">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_3.webp" alt="Automation Anxiety 3">
+        </div>
+        
+        <span class="year-label">1930</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_4.webp" alt="Automation Anxiety 4">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_5.webp" alt="Automation Anxiety 5">
+        </div>
+        
+        <span class="year-label">1940</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_6.webp" alt="Automation Anxiety 6">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_7.webp" alt="Automation Anxiety 7">
+        </div>
+        
+        <span class="year-label">1950</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_8.webp" alt="Automation Anxiety 8">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_9.webp" alt="Automation Anxiety 9">
+        </div>
+        
+        <span class="year-label">1960/1970</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_10.webp" alt="Automation Anxiety 10">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_11.webp" alt="Automation Anxiety 11">
+        </div>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_12.webp" alt="Automation Anxiety 12">
+        </div>
+        
+        <span class="year-label">1980/1990</span>
+        <div class="image-with-year">
+            <img src="./automatisation/automation_anxiety_13.webp" alt="Automation Anxiety 13">
+        </div>
+        
+        <p class="source">Source: <a href="https://newsletter.pessimistsarchive.org/p/robots-have-been-about-to-take-all" target="_blank">Pessimist's Archive Newsletter</a></p>
+    </section>
+
+    <section class="slide">
+        <h2>Le cycle du capital</h2>
+        <!--
+        Le capitalisme est un système dynamique dont la loi constitutive est l'accumulation de capital.
+
+        Quantité d'argent A ---[production]--–> marchandise ---[vente]--–> Quantité d'argent A'
+
+        Plus-value = A' - A
+
+        Ce processus est cyclique : 
+
+        A' ---[production]--–> marchandise ---[vente]--–> A''
+        A'' ---[production]--–> marchandise ---[vente]--–> A'''
+        etc.
+
+        Ici, on représente un cycle statique idéaltypique, ou à chaque recommencement du cycle, la quantité de capital investie est la même (A). La plus-value extraite à chaque cycle est consommée plutôt que réinvestie.
+        -->
+        <img src="./automatisation/cycle.svg" alt="Cycle d'automatisation" class="slide-image">
+    </section>
+
+    <section class="slide">
+        <h2>L'accumulation</h2>
+        <!--
+        Mais en réalité, il est plus rationnel à chaque cycle de réinvestir une partie de a plus-value engrangée afin d'optimiser le cycle suivant.
+
+        Lorsque je pars de A, puis que j'arrive à gagner A' ; au lieu de mettre dans ma poche tout la différence A' - A, je peux faire un pari sur le futur, et décider de la réinvestir pour gagner encore plus au prochain cycle, par exemple je peux investir pour augmenter le volume de marchandises produites, mais je peux aussi investir pour réduire mes coûts de production.
+        -->
+        <img src="./automatisation/accumulation.svg" alt="Accumulation" class="slide-image">
+    </section>
+
+    <section class="slide">
+        <h2>Compétitivité, innovation et viralité</h2>
+
+        <div>
+            <blockquote style="margin-bottom: 1rem;">
+                <p>C'est sa propre vitesse qui fait progresser la technique et ceci pour deux raisons : la première est qu'il faut entretenir les industries traditionnelles. La seconde n'est autre que la loi fondamentale de la société technicienne : "ce qui peut être fait techniquement le sera nécessairement". C'est ainsi que le progrès applique de nouvelles techniques et crée de nouvelles industries sans chercher à savoir si elles sont ou non souhaitables.</p>
+                <strong>Dennis Gabor, 1971</strong>
+            </blockquote>
+
+            <blockquote>
+                <p>« Parce que tout ce qui est technique, sans distinction de bien et de mal, s'utilise forcément quand on l'a en main. Telle est la loi majeure de notre époque. »</p>
+                <strong>Jacques Ellul, <em>La technique ou l'enjeu du siècle</em>, 1954</strong>
+            </blockquote>
+        </div>
+
+        <!--
+        Cette dynamique de compétitivité a un caractère systémique. Lorsqu'un acteur innove, les autres acteurs qui se battent pour le même marché doivent suivre, au risque de perdre du terrain et éventuellement de disparaitre.
+
+        Ainsi dès qu'une firme adopte une technologie permettant de réduire les coûts de production (par exemple en automatisant), la pression concurrentielle pousse les autres acteurs du secteur à imiter cette firme pour préserver leur compétitivité relative.
+
+        En conséquence, si une innovation technique apparait possible, peu importe ses effets ou sa désirabilité à long terme, il suffit qu'un acteur la déploie avec succès pour entrainer tout le monde.
+
+        déterminisme technologique.
+        -->
+    </section>
+
+    <div class="part-title"><span>02</span>Impératifs économiques</div>
+    </div>
+
+    <!---------------------------------------------------------------------->
+
+    <div class="part">
+
+    <section class="slide">
+        <h1><span class="part-number">03</span>imaginaires socio-techniques</h1>
+
+        <!--
+        Mouvement incroyable depuis la pensée radicale des années 60 vers les milliardaires de la tech d'aujourd'hui.
+        Mentionner l'idéologie Californienne comme illustration.
+        -->
+    </section>
+    
     <section class="slide" id="ia-images-slide">
         <h2>l'image de l'IA</h2>
         <!--
@@ -366,17 +398,7 @@
             DuckDuckGo : Intelligence Artificielle
         </button>
     </section>
-    
-    <!---------------------------------------------------------------------->
 
-    <section class="slide">
-        <h1>Racines culturelles <br>et politiques</h1>
-        <p>Ou "L'idéologie Californienne" (<span class="source">Richard Barbrook et Andy Cameron, 1996</span>)</p>
-        <!--
-        Mouvement incroyable depuis la pensée radicale des années 60 vers les milliardaires de la tech d'aujourd'hui.
-        -->
-    </section>
-    
     <section class="slide">
         <h2>Années 60-70 : Le communalisme techno-utopiste</h2>
         <!--
@@ -449,6 +471,22 @@
 
     <section class="slide">
         <div class="split-screen">
+            <!--
+            Formalisation du transhumanisme en tant que mouvement : philosophe américain d'origine anglaise Max O'Connor (Max More), fonde avec Tom Bell en 1988 le mouvement Extropy avec le lancement du magazine Extropy, puis de l'Extropy Institute, première association transhumaniste officielle, espace d'échanges et de discussions, Fédère nombre de figures techno-optimistes californiennes. Extropy en référence à l'Entropy concept très présent dans les textes de Wiener.
+
+            Obsessions des transhumanistes : intelligence artificielle, exploration spatiale, immortalité. 
+
+            Max More président de Alcor Life Extension Foundation, fondée en 1972, qui cryogénise des "patients" dans l'espoir de pouvoir les ressusciter quand la technologie le permettra.
+
+            Utopie techno-scientifique d'une monde où chacun pourrait remodeler sa propre nature. idée que chaque individu, en véritable self-made-man, peut sculpter librement, par la seule force de sa volonté, sa propre identité, considérée comme entièrement plastique et malléable, et viser un perfectionnement constant. Importance de la prothèse, soutenu par le concept de "liberté morphologique", droit de modifier son propre corps.
+
+            Changement de noms, pratique courante parmis les transhumanistes :
+            Tom Bell -> T. O. Morrow
+            Max O'Connor -> Max More
+            Fereidoun M. Esfandiary -> FM-2030
+
+            -> Meet the extropians
+            -->
             <div class="pdf-container">
                 <button class="fullscreen-btn" onclick="toggleFullscreen(this.parentElement)">⛶</button>
                 <embed src="./racines_culturelles/Extropy-01.pdf" type="application/pdf">
@@ -461,40 +499,6 @@
             </div>
         </div>
     </section>
-    
-    <section class="slide excluded-slide">
-        <h2>Extropianisme</h2>
-        <!--
-        Formalisation du transhumanisme en tant que mouvement : philosophe américain d'origine anglaise Max O'Connor (Max More), fonde avec Tom Bell en 1988 le mouvement Extropy avec le lancement du magazine Extropy, puis de l'Extropy Institute, première association transhumaniste officielle, espace d'échanges et de discussions, Fédère nombre de figures techno-optimistes californiennes. Extropy en référence à l'Entropy concept très présent dans les textes de Wiener.
-
-        Obsessions des transhumanistes : intelligence artificielle, exploration spatiale, immortalité. 
-
-        Max More président de Alcor Life Extension Foundation, fondée en 1972, qui cryogénise des "patients" dans l'espoir de pouvoir les ressusciter quand la technologie le permettra.
-
-        Utopie techno-scientifique d'une monde où chacun pourrait remodeler sa propre nature. idée que chaque individu, en véritable self-made-man, peut sculpter librement, par la seule force de sa volonté, sa propre identité, considérée comme entièrement plastique et malléable, et viser un perfectionnement constant. Importance de la prothèse, soutenu par le concept de "liberté morphologique", droit de modifier son propre corps.
-
-        Changement de noms, pratique courante parmis les transhumanistes :
-        Tom Bell -> T. O. Morrow
-        Max O'Connor -> Max More
-        Fereidoun M. Esfandiary -> FM-2030
-
-        -> Meet the extropians
-        -->
-        
-        <div class="split-screen">
-            <div class="pdf-container">
-                <button class="fullscreen-btn" onclick="toggleFullscreen(this.parentElement)">⛶</button>
-                <embed src="./racines_culturelles/Extropy-01.pdf" type="application/pdf">
-            </div>
-            <div>
-                <blockquote style="text-align: left; font-size: 0.9em;">
-                    <p>« Romana Machado – alias "Mistress Romana" – ingénieure en informatique, auteure et capitaliste au sang chaud, s'est présentée déguisée en "l'État" : bustier et mini jupe en vinyle noir, harnais et chaînes, faits sur mesure pour elle par Leather Masters à San Jose, Californie, pour qui elle fait du mannequinat. Elle portait une fine cravache et une laisse, au bout de laquelle son compagnon extraverti Geoff Dale, déguisé en "contribuable", rampait dans une sujétion simulée. Le couple incarnait le symbolisme extropien, l'État étant considéré comme l'une des principales forces répressives de la Voie Lactée. »</p>
-                </blockquote>
-                <p class="source">Meet the Extropians, Wired Magazine 1994<br>Traduction : <a href="https://transhumanistes.com/histoire-du-transhumanisme-les-debuts-des-extropiens-1988/" target="_blank">transhumanistes.com</a></p>
-            </div>
-        </div>
-    </section>
-    
 
     <section class="slide">
         <h2>Années 80-90 : Le cyberespace</h2>
@@ -570,6 +574,12 @@
 
         Faire le lien avec l'aspect viral de l'automatisation.
 
+        Image de l'IA aujourd'hui héritière des visions des pionniers de la Silicon Valley. Anthropomorphisée ("intelligence"), bienveillante, etc.
+
+        Garder à l'esprit que les entrepreneurs de la Silicon Valley ne sont pas des oracles, mais des faiseurs qui ont produit le futur qu'ils envisageaient. Quand Sam Altman averti sur l'avènement des intelligences artificielles générales, le présentant comme une inéluctabilité, il faut bien garder en tête que c'est UN PROJET et non une prévision.
+
+        Intelligence artificielle non humaine ?
+
         Loi de Gabor
         Le marteau
         Les outils conviviaux
@@ -584,81 +594,46 @@
         </div>
     </section>
 
+    <div class="part-title"><span>03</span>Imaginaires socio-techniques</div>
+    </div>
+
     <!---------------------------------------------------------------------->
 
-    <section class="slide">
-        <!--
-        Image de l'IA aujourd'hui héritière des visions des pionniers de la Silicon Valley. Anthropomorphisée ("intelligence"), bienveillante, etc.
+    <div class="part">
 
-        Garder à l'esprit que les entrepreneurs de la Silicon Valley ne sont pas des oracles, mais des faiseurs qui ont produit le futur qu'ils envisageaient. Quand Sam Altman averti sur l'avènement des intelligences artificielles générales, le présentant comme une inéluctabilité, il faut bien garder en tête que c'est UN PROJET et non une prévision.
-        -->
-        <h2>Ruptures</h2>
-        <div class="tag-cloud">
-            <span>Intelligence artificielle générale (IAG)</span>
-            <span>Superintelligence</span>
-            <span>High-Level Machine Intelligence (HLMI)</span>
-            <span>Singularité</span>
-            <span>Explosion d'intelligence</span>
-            <span>IA faible</span>
-            <span>IA forte</span>
-        </div>
-    </section>
-    
-    <section class="slide excluded-slide">
-        <h2>Risques / bénéfices de l'IA</h2>
-        <blockquote>
-            50 % de chance d'une HLMI d'ici 2047 <em>2023 Expert Survey on Progress in AI, AI Impacts</em>
-        </blockquote>
+    <section class="slide">
+        <h1><span class="part-number">04</span>Présent</h1>
     </section>
 
     <section class="slide">
-        <h2>Problème de l'alignement</h2>
-
+        <h2>Destruction créatrice</h2>
         <!--
-        1. La fonction d'utilité peut ne pas être parfaitement alignée avec les valeurs de l'humanité, qui sont (au mieux) très difficiles à définir.
-        2. Tout système intelligent suffisamment capable préférera assurer sa propre existence continue [...] – non pour lui-même, mais pour réussir dans la tâche qui lui est assignée.
-
-        Un système qui optimise une fonction de n variables, où l'objectif dépend d'un sous-ensemble de taille k<n, fixera souvent les variables non contraintes restantes à des valeurs extrêmes ; si l'une de ces variables non contraintes est en réalité quelque chose qui nous tient à cœur, la solution trouvée peut être hautement indésirable. C'est essentiellement l'ancienne histoire du génie dans la lampe, ou de l'apprenti sorcier, ou du roi Midas : vous obtenez exactement ce que vous demandez, pas ce que vous voulez.
-        
-        *Of Myths And Moonshine, Stuart Russell, 2014*
-
-        Dans Conflit Évitable, Isaac Asimov, 1950, les machines ont décidé que la seule manière de suivre la première loi était de prendre contrôle de l'humanité. 
-
-        Première loi : Un robot ne peut porter atteinte à un être humain ni, restant passif, laisser cet être humain exposé au danger.
-        *Cercle Vicieux, Isaac Asimov, 1942*
+        Schumpeter a très tôt théorisé la « destruction créatrice », selon laquelle l'innovation détruit des emplois et des activités existantes mais en génère simultanément de nouveaux. Cette dynamique s'est vérifiée sur le long terme au fil des révolutions industrielles (passage de sociétés agricoles à sociétés industrielles, puis de service).
         -->
-        
-        <blockquote style="margin-bottom: 1rem;">
-            <p>« C'est essentiellement l'ancienne histoire du génie dans la lampe, ou de l'apprenti sorcier, ou du roi Midas : vous obtenez exactement ce que vous demandez, pas ce que vous voulez. »</p>
-            <p style="text-align: right;"><em>Of Myths And Moonshine, Stuart Russell, 2014</em></p>
-        </blockquote>
-        
-        <blockquote>
-            <p>« Un robot ne peut porter atteinte à un être humain ni, restant passif, laisser cet être humain exposé au danger. »</p>
-            <p style="text-align: right;"><em>Cercle Vicieux, Isaac Asimov, 1942</em></p>
-        </blockquote>
-        
-        <p style="margin-top: 2rem;">→ Dans <em>Conflit Évitable</em> (Isaac Asimov, 1950), les machines ont décidé que la seule manière de suivre la première loi était de prendre contrôle de l'humanité.</p>
+        <img src="./automatisation/Population_active_et_emploi_par_grand_secteur_de_1806_à_1990.svg" alt="Population active par secteur 1806-1990" class="slide-image" style="filter: invert(1); max-height: 80vh; width: auto; max-width: 90%;">
     </section>
     
     <section class="slide">
-        <img src="./prospective/ai_impacts_scenarios.svg" alt="AI Impacts Scenarios" class="slide-image">
-        <p class="source">Source: <a href="https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai" target="_blank">2023 Expert Survey on Progress in AI, AI Impacts</a></p>
-    </section>
-
-    <section class="slide">
-        <h2>Continuités</h2>
-    </section>
-
-    <section class="slide">
-        <blockquote>
-            <p>« On a tendance à surestimer l'effet d'une technologie sur le court terme et à sous-estimer son effet sur le long terme. »</p>
-            <p style="text-align: right;">— Roy Amara</p>
-        </blockquote>
-
+        <h2>Polarisation de l'emploi</h2>
         <!--
-        Finalement on entend plus parler des menaces existentielles, et de prophéties technofuturistes, que des impacts concrets et immédiats de l'IA sur nos sociétés.
+        Depuis une trentaine d'années, des études (dont Acemoglu & Restrepo) montrent une tendance à l'accélération de l'automatisation combinée à un ralentissement de la création de nouvelles tâches, ce qui modifie l'équilibre historique entre destruction et création d'emplois.
+
+        Dans les pays développés, on observe de plus une diminution des emplois requérant des niveaux d'éducation moyens, au profit d'emplois peu qualifiés ou d'emplois très qualifiés.
+
+        Plus récemment, la croissance des emplois hautement qualifiés s'est ralentie.
         -->
+        <img src="./automatisation/polarisation_emploi.png" alt="Polarisation de l'emploi" class="slide-image" style="filter: invert(1); height: 120%; width: auto; max-width: 100%; object-fit: contain;">
+        <p class="source">Source: "Why Are There Still So Many Jobs? The History and Future of Workplace Automation", David H. Autor, 2015</p>
+    </section>
+    
+    <section class="slide">
+        <h2>Le paradoxe de Polanyi</h2>
+
+        <blockquote>
+            <p>« We can know more than we can tell »</p>
+            <p>(« Nous en savons plus que ce que nous pouvons exprimer »)</p>
+            <p style="text-align: right;">— Michael Polanyi, 1966</p>
+        </blockquote>
     </section>
 
     <section class="slide">
@@ -698,23 +673,153 @@
     </section>
     
     <section class="slide">
-        <h2>Inégalités sociales</h2>
+        <h2>Qui est-ce ?</h2>
         <!--
         Biais raciaux des IA : si on montre que des chaises à 4 pieds alors système pas capable de reconnaître autre chose.
         The fragment on machines
         -->
-        <img src="./prospective/face_depixelizer_obama.jpg" alt="Face depixelizer Obama bias" class="slide-image">
+        <div class="blur-reveal" onclick="this.classList.toggle('revealed')">
+            <img src="./prospective/face_depixelizer_obama.jpg" alt="Face depixelizer Obama bias" class="slide-image">
+            <img src="./prospective/face_depixelizer_obama.jpg" alt="">
+        </div>
     </section>
+
+    <div class="part-title"><span>04</span>Présent</div>
+    </div>
+
+    <!---------------------------------------------------------------------->
+
+    <div class="part">
+
+    <section class="slide">
+        <h1><span class="part-number">05</span>Futur</h1>
+    </section>
+
+    <section class="slide">
+        <h2>Le concept d'émergence</h2>
+
+        <div>
+            <blockquote style="margin-bottom: 1rem;">
+                <p>« At each level of complexity entirely new properties appear »</p>
+                <p>(« À chaque niveau de complexité, des propriétés entièrement nouvelles apparaissent »)</p>
+            </blockquote>
+
+            <blockquote>
+                <p>« Psychology is not applied biology, nor is biology applied chemistry »</p>
+                <p>(« La psychologie n'est pas de la biologie appliquée, et la biologie n'est pas de la chimie appliquée »)</p>
+                <p style="text-align: right;">— Philip W. Anderson, <em>More Is Different</em>, 1972</p>
+            </blockquote>
+        </div>
+    </section>
+
+    <section class="slide">
+        <h2>Problème de l'alignement</h2>
+
+        <!--
+        1. La fonction d'utilité peut ne pas être parfaitement alignée avec les valeurs de l'humanité, qui sont (au mieux) très difficiles à définir.
+        2. Tout système intelligent suffisamment capable préférera assurer sa propre existence continue [...] – non pour lui-même, mais pour réussir dans la tâche qui lui est assignée.
+
+        Un système qui optimise une fonction de n variables, où l'objectif dépend d'un sous-ensemble de taille k<n, fixera souvent les variables non contraintes restantes à des valeurs extrêmes ; si l'une de ces variables non contraintes est en réalité quelque chose qui nous tient à cœur, la solution trouvée peut être hautement indésirable. C'est essentiellement l'ancienne histoire du génie dans la lampe, ou de l'apprenti sorcier, ou du roi Midas : vous obtenez exactement ce que vous demandez, pas ce que vous voulez.
+        
+        *Of Myths And Moonshine, Stuart Russell, 2014*
+
+        Dans Conflit Évitable, Isaac Asimov, 1950, les machines ont décidé que la seule manière de suivre la première loi était de prendre contrôle de l'humanité. 
+
+        Première loi : Un robot ne peut porter atteinte à un être humain ni, restant passif, laisser cet être humain exposé au danger.
+        *Cercle Vicieux, Isaac Asimov, 1942*
+        -->
+        
+        <blockquote style="margin-bottom: 1rem;">
+            <p>« C'est essentiellement l'ancienne histoire du génie dans la lampe, ou de l'apprenti sorcier, ou du roi Midas : vous obtenez exactement ce que vous demandez, pas ce que vous voulez. »</p>
+            <p style="text-align: right;"><em>Of Myths And Moonshine, Stuart Russell, 2014</em></p>
+        </blockquote>
+        
+        <blockquote>
+            <p>« Un robot ne peut porter atteinte à un être humain ni, restant passif, laisser cet être humain exposé au danger. »</p>
+            <p style="text-align: right;"><em>Cercle Vicieux, Isaac Asimov, 1942</em></p>
+        </blockquote>
+        
+        <p style="margin-top: 2rem;">→ Dans <em>Conflit Évitable</em> (Isaac Asimov, 1950), les machines ont décidé que la seule manière de suivre la première loi était de prendre contrôle de l'humanité.</p>
+    </section>
+
+    <section class="slide">
+        <h2>Loi d'Amara</h2>
+        <blockquote>
+            <p>« On a tendance à surestimer l'effet d'une technologie sur le court terme et à sous-estimer son effet sur le long terme. »</p>
+            <p style="text-align: right;">— Roy Amara</p>
+        </blockquote>
+
+        <!--
+        Finalement on entend plus parler des menaces existentielles, et de prophéties technofuturistes, que des impacts concrets et immédiats de l'IA sur nos sociétés.
+        -->
+    </section>
+
+    <section class="slide">
+        <h2>Les outils conviviaux</h2>
+    </section>
+
+    <section class="slide">
+        <h2>Économie post-capitaliste</h2>
+    </section>
+
+    <section class="slide">
+        <h2>Intelligence artificielle non humaine</h2>
+    </section>
+
+    <div class="part-title"><span>05</span>Futur</div>
+    </div>
 
     <section class="slide tall-slide">
         <h2>Bibliographie</h2>
         <ul>
             <li><strong>Aux sources de l'utopie numérique</strong><br>De la contre-culture à la cyberculture, Stewart Brand, un homme d'influence<br><em>Fred Turner | 2006</em></li>
+            <li><strong>L'idéologie Californienne</strong><br><em>Richard Barbrook et Andy Cameron | 1996</em></li>
             <li><strong>Le Transhumanisme</strong><br><em>Nicolas le Dévédec | 2024</em></li>
             <li><strong>Fragment sur les machines (Grundrisse)</strong><br><em>Karl Marx | 1857</em></li>
             <li><strong>Le Réalisme capitaliste. N'y a-t-il pas d'alternative ?</strong><br><em>Mark Fisher | 2009</em></li>
             <li><strong>La Terraformation</strong><br><em>Benjamin H. Bratton | 2019</em></li>
+            
         </ul>
+    </section>
+
+    <!---------------------------------------------------------------------->
+    <!-- Corbeille : slides exclues, cachées par .excluded-slide -->
+    <!---------------------------------------------------------------------->
+
+    <section class="slide excluded-slide">
+        <h2>L'automatisation</h2>
+        <!-- Lorsque cet investissement prend la forme de machines ou de systèmes techniques destinés à substituer ou augmenter du travail vivant, on parle d'automatisation.
+        
+        Celle-ci réduit la dépendance aux coûts salariaux et renforce la productivité du travail. Elle permet ainsi à chaque cycle d'augmenter la plus-value par rapport au cycle précédent. -->
+        <img src="./automatisation/automatisation.svg" alt="Automatisation" class="slide-image">
+    </section>
+
+    <section class="slide excluded-slide">
+        <!--
+
+        -->
+        <h2>Ruptures</h2>
+        <div class="tag-cloud">
+            <span>Intelligence artificielle générale (IAG)</span>
+            <span>Superintelligence</span>
+            <span>High-Level Machine Intelligence (HLMI)</span>
+            <span>Singularité</span>
+            <span>Explosion d'intelligence</span>
+            <span>IA faible</span>
+            <span>IA forte</span>
+        </div>
+    </section>
+
+    <section class="slide excluded-slide">
+        <h2>Risques / bénéfices de l'IA</h2>
+        <blockquote>
+            50 % de chance d'une HLMI d'ici 2047 <em>2023 Expert Survey on Progress in AI, AI Impacts</em>
+        </blockquote>
+    </section>
+
+    <section class="slide excluded-slide">
+        <img src="./prospective/ai_impacts_scenarios.svg" alt="AI Impacts Scenarios" class="slide-image">
+        <p class="source">Source: <a href="https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai" target="_blank">2023 Expert Survey on Progress in AI, AI Impacts</a></p>
     </section>
 
     <script>
