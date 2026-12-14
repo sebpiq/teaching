@@ -528,6 +528,88 @@ tfoot tr {
     width: 50%;
 }
 
+/* ── Slide : Le chômage technologique ────────────────────────────── */
+
+#chomage-slide figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+#chomage-slide figcaption {
+    align-self: flex-start;
+    font-family: 'Silkscreen';
+    font-size: 1.6rem;
+}
+
+#chomage-slide img {
+    max-width: 90%;
+    max-height: 75vh;
+}
+
+#chomage-slide .source {
+    align-self: flex-end;
+}
+
+.inverted {
+    filter: invert(1);
+}
+
+/* ── Slide : Aujourd'hui ─────────────────────────────────────────── */
+
+#today-slide .photo-grid figure::before {
+    content: none;
+}
+
+/* ── Slide : Influences (conclusion des parties 02 et 03) ─────────── */
+
+.influences {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.influences figure {
+    position: relative;
+    min-height: 0;
+}
+
+.influences img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.influences blockquote {
+    position: absolute;
+    left: 1.5rem;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 1.5rem 2rem;
+    font-size: 1.6rem;
+}
+
+.influences-axis {
+    margin-bottom: 0.8rem;
+    font-family: 'Silkscreen';
+    font-size: 1.3rem;
+}
+
+.influences-source {
+    margin-top: 0.8rem;
+    font-size: 1.3rem;
+    font-style: italic;
+    text-align: right;
+}
+
 /* ── Slide : Plan ────────────────────────────────────────────────── */
 
 #plan-slide li {
