@@ -645,3 +645,57 @@ body.notes-mode {
 .slide-notes:empty {
     display: none;
 }
+
+/* ── Liens vers les modes, en haut de la première slide ──────────── */
+
+.slide:has(> .mode-links) {
+    position: relative;
+}
+
+.mode-links {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    gap: 1rem;
+    font-size: 1rem;
+}
+
+/* ── Mode impression (?print), une citation par A4 ─────────────── */
+
+@page {
+    size: A4 portrait;
+    margin: 20mm;
+}
+
+body.print-mode {
+    background-color: #fff;
+    color: #000;
+    font-size: 22pt;
+    height: auto;
+    max-width: none;
+    overflow: visible;
+    scroll-snap-type: none;
+}
+
+body.print-mode h2 {
+    font-size: 150%;
+}
+
+body.print-mode blockquote {
+    border-left-color: #000;
+}
+
+/* The A4 height minus its margins, kept a millimetre short so that a page never spills onto the next. */
+.quote-page {
+    height: 256mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2em;
+    break-after: page;
+}
+
+.quote-page:last-child {
+    break-after: auto;
+}
