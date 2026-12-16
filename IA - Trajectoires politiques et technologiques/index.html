@@ -12,6 +12,7 @@
         <nav class="mode-links">
             <a href="?notes">notes</a>
             <a href="?print=04">print</a>
+            <a href="?print-notes">print notes</a>
         </nav>
         <h1>IA : Trajectoires politiques et technologiques</h1>
         <p>Sébastien Piquemal - sebpiq@protonmail.com</p>
@@ -46,6 +47,7 @@
         <h2>On partage l'addition ?</h2>
         <!--
         Exercice : Ecrire une procédure pour calculer le partage de l'addition au restaurant.
+        Ecrivez-le comme vous l'expliqueriez à un enfant.
         -->
         <div>
             <img src="./apprentissage_machine/plate.png" alt="Assiette et couverts" class="slide-image">
@@ -69,6 +71,9 @@
     </section>
 
     <section class="slide" id="addition-procedure-slide">
+        <!--
+        Bravo vous venez d'écrire un algorithme.
+        -->
         <h2>Instructions pour calculer <br>le partage de l'addition</h2>
         <table>
             <tr><th><strong>Au début</strong></th><td>→</td><td>Donner à chaque personne un total de 0 €</td></tr>
@@ -460,6 +465,7 @@
         Terme inventé par Julian Huxley, biologiste britannique frère d'Aldous Huxley, ancien membre de la "British Eugenics Society". Huxley ne croyait pas à l'application du concept de race à l'espèce humaine, mais croyait à une base génétique aux classes sociales.
 
         Naissance dans les années 60-70, contexte technophile de la contre-culture américaine.
+        
         influence de la cybernétique : il n'existe aucune différence ontologique entre l'humain, le vivant et la machine. Tous les trois forment un continuum dans leur effort commun pour lutter contre l'entropie.
 
         Au moment où les machines sont envisagées comme un outil d'émancipation, grandit aussi l'idée que la technologie pourrait permettre à l'humain de dépasser ses limites : super-intelligence, immortalité, conquête de l'espace, rien ne semble hors de portée.
@@ -633,6 +639,10 @@
 
     <section class="slide">
         <h1><span class="part-number">03</span>Présent</h1>
+
+        <!--
+        Important de réaliser qu'une grande partie de ce qu'on reproche à l'IA en réalité lui précède.
+        -->
     </section>
 
     <section class="slide tall-slide" id="chomage-slide">
@@ -722,7 +732,6 @@
         <h2>Qui est-ce ?</h2>
         <!--
         Biais raciaux des IA : si on montre que des chaises à 4 pieds alors système pas capable de reconnaître autre chose.
-        The fragment on machines
         -->
         <div class="blur-reveal" onclick="this.classList.toggle('revealed')">
             <img src="./prospective/face_depixelizer_obama.jpg" alt="Face depixelizer Obama bias" class="slide-image">
@@ -739,6 +748,10 @@
 
     <section class="slide">
         <h1><span class="part-number">04</span>Futur</h1>
+
+        <!--
+        Petit atelier de futurologie : imaginez une prédiction en lien avec l'IA inspirée par cette phrase.
+        -->
     </section>
 
     <section class="slide">
@@ -927,6 +940,10 @@
             showNotes();
         }
 
+        if (new URLSearchParams(location.search).has('print-notes')) {
+            showNotesForPrint();
+        }
+
         if (new URLSearchParams(location.search).has('print')) {
             showQuotesForPrint(new URLSearchParams(location.search).get('print'));
         }
@@ -953,13 +970,36 @@
             document.body.replaceChildren(...pages);
         }
 
+        // The slide's notes, from its own HTML comments.
+        function slideNotes(slide) {
+            return [...slide.childNodes]
+                .filter(node => node.nodeType === Node.COMMENT_NODE)
+                .map(node => node.textContent.split('\n').map(line => line.trim()).join('\n').trim())
+                .filter(notes => notes)
+                .join('\n\n');
+        }
+
+        // Every slide's notes under its title, as one document to print.
+        function showNotesForPrint() {
+            const entries = [...document.querySelectorAll('.slide:not(.excluded-slide)')]
+                .map(slide => ({ title: slide.querySelector('h1, h2'), notes: slideNotes(slide) }))
+                .filter(({ title, notes }) => title || notes)
+                .map(({ title, notes }) => {
+                    const entry = document.createElement('section');
+                    entry.className = 'notes-entry';
+                    const text = document.createElement('p');
+                    text.textContent = notes;
+                    entry.append(...(title ? [title] : []), text);
+                    return entry;
+                });
+            document.body.className = 'print-mode notes-print-mode';
+            document.body.replaceChildren(...entries);
+        }
+
         function showNotes() {
             document.body.classList.add('notes-mode');
             for (const slide of document.querySelectorAll('.slide:not(.excluded-slide)')) {
-                const notes = [...slide.childNodes]
-                    .filter(node => node.nodeType === Node.COMMENT_NODE)
-                    .map(node => node.textContent.split('\n').map(line => line.trim()).join('\n').trim())
-                    .join('\n\n');
+                const notes = slideNotes(slide);
 
                 const row = document.createElement('div');
                 row.className = 'slide-row';

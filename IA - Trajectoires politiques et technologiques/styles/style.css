@@ -699,3 +699,26 @@ body.print-mode blockquote {
 .quote-page:last-child {
     break-after: auto;
 }
+
+/* ── Mode impression des notes (?print-notes) ─────────────────────── */
+
+body.notes-print-mode {
+    font-size: 12pt;
+}
+
+.notes-entry h1,
+.notes-entry h2 {
+    margin: 1.5em 0 0.5em;
+    font-size: 150%;
+    text-align: left;
+    break-after: avoid;
+}
+
+.notes-entry h1 {
+    font-size: 200%;
+}
+
+.notes-entry p {
+    line-height: 1.4;
+    white-space: pre-wrap;
+}
